@@ -48,52 +48,52 @@ function Hero() {
           </div>
           <div className="relative">
             <img
-              src="https://images.pexels.com/photos/31145466/pexels-photo-31145466.jpeg"
-              alt="Electronics"
+              src="https://images.pexels.com/photos/29906028/pexels-photo-29906028.jpeg"
+              alt="Fashion"
               className="w-80 h-50 object-cover rounded-lg shadow-md"
             />
             <span className="absolute bottom-20 left-25 text-primary-background text-center  font-display font-bold">
-              Electronics
+              Fashion
             </span>
           </div>
           <div className="relative">
             <img
-              src="https://images.pexels.com/photos/31145466/pexels-photo-31145466.jpeg"
-              alt="Electronics"
+              src="https://images.pexels.com/photos/31642726/pexels-photo-31642726.jpeg"
+              alt="watches"
               className="w-80 h-50 object-cover rounded-lg shadow-md"
             />
             <span className="absolute bottom-20 left-25 text-primary-background text-center  font-display font-bold">
-              Electronics
+              Watches
             </span>
           </div>
           <div className="relative">
             <img
-              src="https://images.pexels.com/photos/31145466/pexels-photo-31145466.jpeg"
-              alt="Electronics"
+              src="https://images.pexels.com/photos/20368192/pexels-photo-20368192.jpeg"
+              alt="Accessories"
               className="w-80 h-50 object-cover rounded-lg shadow-md"
             />
             <span className="absolute bottom-20 left-25 text-primary-background text-center  font-display font-bold">
-              Electronics
+              Accessories
             </span>
           </div>
           <div className="relative">
             <img
-              src="https://images.pexels.com/photos/31145466/pexels-photo-31145466.jpeg"
-              alt="Electronics"
+              src="https://images.pexels.com/photos/6782349/pexels-photo-6782349.jpeg"
+              alt="Home & Living"
               className="w-80 h-50 object-cover rounded-lg shadow-md"
             />
             <span className="absolute bottom-20 left-25 text-primary-background text-center  font-display font-bold">
-              Electronics
+              Home & Living
             </span>
           </div>
           <div className="relative">
             <img
-              src="https://images.pexels.com/photos/31145466/pexels-photo-31145466.jpeg"
-              alt="Electronics"
+              src="https://images.pexels.com/photos/12352170/pexels-photo-12352170.jpeg"
+              alt="Beauty"
               className="w-80 h-50 object-cover rounded-lg shadow-md"
             />
             <span className="absolute bottom-20 left-25 text-primary-background text-center  font-display font-bold">
-              Electronics
+              Beauty
             </span>
           </div>
         </div>
