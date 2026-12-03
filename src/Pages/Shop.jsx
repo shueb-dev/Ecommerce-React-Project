@@ -1,9 +1,10 @@
 import React from "react";
+import ProductList from "../Components/ProductList";
 
 function Shop() {
   return (
     <div>
-      <h1>Welcome to shop page</h1>
+      <ProductList />
     </div>
   );
 }
