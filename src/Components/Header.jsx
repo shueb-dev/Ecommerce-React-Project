@@ -1,0 +1,67 @@
+import React from "react";
+import { FaUserCircle } from "react-icons/fa";
+import { FiSearch } from "react-icons/fi";
+import { IoCartOutline } from "react-icons/io5";
+import { Link } from "react-router-dom";
+
+function Header() {
+  return (
+    <div className="fixed top-0 left-0 right-0 bg-primary-background bg-opacity-60 z-10 shadow backdrop-blur-md">
+      <div className="max-w-4xl flex justify-between items-center p-3 m-auto">
+        {/* Logo section  */}
+        <div className="font-heading text-2xl font-black text-primary-accent cursor-pointer">
+          <Link to="/" className="text-primary-text">
+            NOVA
+          </Link>
+        </div>
+
+        {/* LINKS SECTION  */}
+        <div className="">
+          <ul className="flex gap-4 justify-between items-center">
+            <Link
+              to="/"
+              className="text-primary-text font-display font-medium transition-colors hover:text-primary-accent cursor-pointer"
+            >
+              Home
+            </Link>
+            <Link
+              to="/Shop"
+              className="text-primary-text font-display font-medium transition-colors hover:text-primary-accent cursor-pointer"
+            >
+              Shop
+            </Link>
+            <Link
+              to="/About"
+              className="text-primary-text font-display font-medium transition-colors hover:text-primary-accent cursor-pointer"
+            >
+              About
+            </Link>
+            <Link
+              to="/Contact"
+              className="text-primary-text font-display font-medium transition-colors hover:text-primary-accent cursor-pointer"
+            >
+              Contact
+            </Link>
+          </ul>
+        </div>
+
+        {/* cart login section  */}
+        <div className="flex gap-4 justify-between items-center">
+          <Link to="/Login" className="">
+            <FaUserCircle className="text-2xl text-primary-text transition-colors hover:text-primary-accent" />
+          </Link>
+
+          <div className="">
+            <FiSearch className="text-2xl text-primary-text transition-colors hover:text-primary-accent" />
+          </div>
+
+          <Link to="/Cart" className="">
+            <IoCartOutline className="text-2xl text-primary-text transition-colors hover:text-primary-accent" />
+          </Link>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export default Header;
