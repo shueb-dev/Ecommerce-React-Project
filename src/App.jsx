@@ -5,7 +5,7 @@ import { Outlet } from "react-router-dom";
 
 function App() {
   return (
-    <div className="max-w-4xl m-auto pt-16">
+    <div className=" m-auto pt-16">
       <Header />
       <Outlet />
       <Footer />

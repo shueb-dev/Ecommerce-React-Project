@@ -2,7 +2,7 @@ import React from "react";
 
 function Hero() {
   return (
-    <>
+    <div className="max-w-5xl m-auto mt-10 ">
       <div className="flex flex-col-2 justify-between items-center gap-6 pt-6">
         <div className="w-1/2 space-y-6">
           <h2 className="text-primary-text font-display font-black text-2xl">
@@ -98,7 +98,7 @@ function Hero() {
           </div>
         </div>
       </div>
-    </>
+    </div>
   );
 }
 

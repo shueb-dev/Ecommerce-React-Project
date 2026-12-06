@@ -3,7 +3,7 @@ import ProductList from "../Components/ProductList";
 
 function Shop() {
   return (
-    <div>
+    <div className="max-w-5xl m-auto">
       <ProductList />
     </div>
   );

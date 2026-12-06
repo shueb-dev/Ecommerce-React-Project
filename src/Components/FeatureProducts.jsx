@@ -19,7 +19,7 @@ function FeatureProducts() {
 
   //   console.log(productData);
   return (
-    <div className="mt-20">
+    <div className="max-w-5xl m-auto mt-20">
       <h2 className="text-black text-2xl font-display font-bold mb-6">
         Featured Products
       </h2>
