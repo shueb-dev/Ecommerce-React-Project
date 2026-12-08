@@ -9,6 +9,7 @@ import About from "./Pages/About.jsx";
 import Contact from "./Pages/Contact.jsx";
 import Cart from "./Pages/Cart.jsx";
 import Login from "./Pages/Login.jsx";
+import Product from "./Pages/Product.jsx";
 
 const routerProvider = createBrowserRouter([
   {
@@ -22,6 +23,10 @@ const routerProvider = createBrowserRouter([
       {
         path: "Shop",
         element: <Shop />,
+      },
+      {
+        path: "product-details/:id",
+        element: <Product />,
       },
       {
         path: "About",

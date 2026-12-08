@@ -1,8 +1,10 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 function ProductItem({ product }) {
   return (
-    <div
+    <Link
+      to={`/product-details/${product.id}`}
       className="border-lg  border-secondary-text shadow-sm hover:shadow-lg transition-shadow duration-200 ease-in-out"
       key={product.id}
     >
@@ -35,7 +37,7 @@ function ProductItem({ product }) {
           </span>
         </div>
       </div>
-    </div>
+    </Link>
   );
 }
 
