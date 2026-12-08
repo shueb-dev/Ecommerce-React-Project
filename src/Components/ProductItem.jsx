@@ -3,12 +3,12 @@ import React from "react";
 function ProductItem({ product }) {
   return (
     <div
-      className="border-lg border-secondary-text shadow-sm hover:shadow-lg transition-shadow duration-200 ease-in-out"
+      className="border-lg  border-secondary-text shadow-sm hover:shadow-lg transition-shadow duration-200 ease-in-out"
       key={product.id}
     >
       <img
         src={product.thumbnail}
-        className="w-full h-58 object-cover rounded-md"
+        className="w-full h-55 object-cover rounded-md"
       />
       <div className="p-4">
         <h3 className="text-primary-text font-bold text-lg font-display">
