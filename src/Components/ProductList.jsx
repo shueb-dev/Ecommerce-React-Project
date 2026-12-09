@@ -1,22 +1,37 @@
 import axios from "axios";
 import React, { useEffect, useState } from "react";
 import ProductItem from "./ProductItem";
+import ProductsSkeleton from "./ProductsSkeleton";
 // import ProductItem from "./ProductItem";
 
 function ProductList() {
   const [products, setProducts] = useState([]);
+  const [Loading, setLoading] = useState(false);
 
   useEffect(() => {
     const fetchProducts = async () => {
+      try {
+        setLoading(true);
+        const { data } = await axios.get(
+          "https://dummyjson.com/products?limit=100",
+        );
+        setProducts(data.products);
+        setLoading(false);
+        // console.log(data);
+      } catch (e) {
+        console.log(e);
+        setLoading(false);
+      }
       const { data } = await axios.get(
         "https://dummyjson.com/products?limit=100",
       );
       setProducts(data.products);
-      console.log(data);
+      setLoading(false);
+      // console.log(data);
     };
     fetchProducts();
   }, []);
-
+  if (Loading) return <ProductsSkeleton />;
   return (
     <div className="mt-20 max-w-5xl m-auto">
       <h2 className="text-black text-2xl font-display font-bold mb-6">
