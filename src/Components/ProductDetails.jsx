@@ -29,7 +29,10 @@ function ProductDetails() {
   return (
     product && (
       <div className="max-w-4xl p-4 md:8 m-auto">
-        <button className="bg-primary-accent py-2 px-4 font-semibold rounded-md shadow shadow:md transition-colors ease-in-out duration-200 hover:bg-primary-text text-white text-xl cursor-pointer">
+        <button
+          className="bg-primary-accent py-2 px-4 font-semibold rounded-md shadow shadow:md transition-colors ease-in-out duration-200 hover:bg-primary-text text-white text-xl cursor-pointer"
+          onClick={() => navigate(-1)}
+        >
           ←Go Back
         </button>
         <h2 className="text-xl font-semibold font-heading mt-4">

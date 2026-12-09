@@ -1,5 +1,6 @@
 import axios from "axios";
 import React, { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 
 function NewArrivals() {
   const [products, setProducts] = useState([]);
@@ -28,7 +29,8 @@ function NewArrivals() {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-4 mt-6 gap-6 ">
           {products.map((product) => (
-            <div
+            <Link
+              to={`/product-details/${product.id}`}
               className="border-lg border-secondary-text shadow-sm hover:shadow-lg transition-shadow duration-200 ease-in-out"
               key={product.id}
             >
@@ -63,7 +65,7 @@ function NewArrivals() {
                   </span>
                 </div>
               </div>
-            </div>
+            </Link>
           ))}
         </div>
       </div>

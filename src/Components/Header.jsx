@@ -48,15 +48,18 @@ function Header() {
         {/* cart login section  */}
         <div className="flex gap-4 justify-between items-center">
           <Link to="/Login" className="">
-            <FaUserCircle className="text-2xl text-primary-text transition-colors hover:text-primary-accent" />
+            <FaUserCircle className="text-3xl text-primary-text transition-colors hover:text-primary-accent" />
           </Link>
 
           <div className="">
-            <FiSearch className="text-2xl text-primary-text transition-colors hover:text-primary-accent" />
+            <FiSearch className="text-3xl text-primary-text transition-colors hover:text-primary-accent" />
           </div>
 
-          <Link to="/Cart" className="">
-            <IoCartOutline className="text-2xl text-primary-text transition-colors hover:text-primary-accent" />
+          <Link to="/Cart" className="relative">
+            <IoCartOutline className="text-3xl text-primary-text transition-colors hover:text-primary-accent" />
+            <span className="absolute -top-2  -right-2 bg-primary-accent w-5 h-5 rounded-full flex items-center justify-center text-primary-background">
+              0
+            </span>
           </Link>
         </div>
       </div>
