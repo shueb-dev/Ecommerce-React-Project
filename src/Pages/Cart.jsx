@@ -1,9 +1,10 @@
 import React from "react";
+import CartItems from "../Components/CartItems";
 
 function Cart() {
   return (
     <div>
-      <h1>Welcome to cart page</h1>
+      <CartItems />
     </div>
   );
 }
