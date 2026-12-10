@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { GoTrash } from "react-icons/go";
+import Payment from "./Payment";
 
 function CartItems() {
   const products = [
@@ -244,7 +245,7 @@ function CartItems() {
   return (
     <div className="max-w-4xl m-auto flex flex-col lg:flex-row p-4 lg-p-8 space-y-6 lg:space-y-0 space-x-6">
       <div className="flex-1">
-        <h1 className="text-primary-text text-xl font-display mt-6">
+        <h1 className="text-primary-text text-xl font-display mt-6 mb-6">
           {products.length > 0
             ? "Your Cart Items"
             : "Your cart is empty please go and add some products"}
@@ -286,7 +287,7 @@ function CartItems() {
                   </div>
                 </div>
 
-                <button className="text-red-600 text-2xl hover:text-red-800 transition-colors ease-in-out duration-200">
+                <button className="text-red-600 text-2xl  hover:text-red-800 transition-colors ease-in-out duration-200">
                   <GoTrash />
                 </button>
               </div>
@@ -294,6 +295,7 @@ function CartItems() {
           </div>
         ))}
       </div>
+      <Payment />
     </div>
   );
 }
