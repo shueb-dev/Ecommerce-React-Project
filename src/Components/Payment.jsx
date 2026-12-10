@@ -1,6 +1,8 @@
 import React from "react";
+import useShop from "../ShopContext";
 
 function Payment() {
+  const { total } = useShop();
   return (
     <div className="lg:w-1/3 mt-20 ml-4">
       <div className="border border-primary-accent rounded-lg p-4">
@@ -25,13 +27,13 @@ function Payment() {
             <h3 className="font-display text-primary-text font-semibold">
               Subtotal
             </h3>
-            <p className="font-md text-secondary-text font-bold">$43843</p>
+            <p className="font-md text-secondary-text font-bold">{total}</p>
           </div>
           <div className="flex justify-between items-center">
             <h3 className="font-display text-primary-text font-semibold">
               Total
             </h3>
-            <p className="font-md text-primary-accent font-bold">$50000</p>
+            <p className="font-md text-primary-accent font-bold">{total}</p>
           </div>
         </div>
 

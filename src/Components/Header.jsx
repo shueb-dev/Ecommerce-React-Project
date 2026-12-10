@@ -3,8 +3,11 @@ import { FaUserCircle } from "react-icons/fa";
 import { FiSearch } from "react-icons/fi";
 import { IoCartOutline } from "react-icons/io5";
 import { Link } from "react-router-dom";
+import Product from "../Pages/Product";
+import useShop from "../ShopContext";
 
 function Header() {
+  const { products } = useShop();
   return (
     <div className="fixed top-0 left-0 right-0 bg-primary-background bg-opacity-60 z-10 shadow backdrop-blur-md">
       <div className="max-w-4xl flex justify-between items-center p-3 m-auto">
@@ -58,7 +61,7 @@ function Header() {
           <Link to="/Cart" className="relative">
             <IoCartOutline className="text-3xl text-primary-text transition-colors hover:text-primary-accent" />
             <span className="absolute -top-2  -right-2 bg-primary-accent w-5 h-5 rounded-full flex items-center justify-center text-primary-background">
-              0
+              {products.length}
             </span>
           </Link>
         </div>

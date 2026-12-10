@@ -2,12 +2,16 @@ import axios from "axios";
 import React, { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import ProductDetailsSkeleton from "./ProductDetailsSkeleton";
+import { useContext } from "react";
+import { ShopContext } from "../ShopContext";
 
 function ProductDetails() {
   const { id } = useParams();
   const navigate = useNavigate();
   const [product, setProduct] = useState(null);
   const [mainImage, setMainImage] = useState();
+
+  const context = useContext(ShopContext);
 
   useEffect(() => {
     const getProduct = async () => {
@@ -84,7 +88,10 @@ function ProductDetails() {
               </span>
             </div>
 
-            <button className="bg-primary-accent py-2 px-4 font-semibold rounded-md shadow shadow:md transition-colors ease-in-out duration-200 hover:bg-primary-text text-white text-xl cursor-pointer mt-6">
+            <button
+              onClick={() => context.addToCart(product)}
+              className="bg-primary-accent py-2 px-4 font-semibold rounded-md shadow shadow:md transition-colors ease-in-out duration-200 hover:bg-primary-text text-white text-xl cursor-pointer mt-6"
+            >
               Add Cart
             </button>
           </div>
