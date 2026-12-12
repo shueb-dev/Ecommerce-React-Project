@@ -47,6 +47,7 @@ function CartItems() {
                       onChange={(e) =>
                         updateProductQuantity(product, e.target.value)
                       }
+                      defaultValue={product.quantity}
                       type="number"
                       min={1}
                       className="w-16 border border-gray-300 font-semibold rounded-md shadow ml-4"

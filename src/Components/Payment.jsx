@@ -2,7 +2,7 @@ import React from "react";
 import useShop from "../ShopContext";
 
 function Payment() {
-  const { total } = useShop();
+  const { total, clearCart } = useShop();
   return (
     <div className="lg:w-1/3 mt-20 ml-4">
       <div className="border border-primary-accent rounded-lg p-4">
@@ -38,7 +38,10 @@ function Payment() {
         </div>
 
         {/* cart button  */}
-        <div className="bg-primary-accent py-2 px-2  font-semibold cursor-pointer rounded-lg mt-6 text-center  text-primary-background w-full shadow-md transition-colors hover:bg-primary-text duration-200 ease-in-out">
+        <div
+          onClick={() => clearCart()}
+          className="bg-primary-accent py-2 px-2  font-semibold cursor-pointer rounded-lg mt-6 text-center  text-primary-background w-full shadow-md transition-colors hover:bg-primary-text duration-200 ease-in-out"
+        >
           Proceed To CheckOut
         </div>
       </div>
