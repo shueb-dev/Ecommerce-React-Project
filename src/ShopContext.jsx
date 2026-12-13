@@ -1,10 +1,19 @@
-import { createContext, useContext, useReducer } from "react";
+import { createContext, useContext, useEffect, useReducer } from "react";
 import ShopReducer, { initialState } from "./ShopReducer";
 
 export const ShopContext = createContext(initialState);
 
 export const ShopProvider = ({ children }) => {
   const [state, dispatch] = useReducer(ShopReducer, initialState);
+
+  //  add cart product to local storage
+
+  useEffect(() => {
+    localStorage.setItem(
+      "cart_items",
+      JSON.stringify({ total: state.total, products: state.products }),
+    );
+  });
 
   //   calculate Total function
 

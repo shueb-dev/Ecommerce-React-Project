@@ -54,9 +54,9 @@ function Header() {
             <FaUserCircle className="text-3xl text-primary-text transition-colors hover:text-primary-accent" />
           </Link>
 
-          <div className="">
+          <Link to="/Shop" className="">
             <FiSearch className="text-3xl text-primary-text transition-colors hover:text-primary-accent" />
-          </div>
+          </Link>
 
           <Link to="/Cart" className="relative">
             <IoCartOutline className="text-3xl text-primary-text transition-colors hover:text-primary-accent" />

@@ -1,12 +1,18 @@
 import axios from "axios";
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import ProductItem from "./ProductItem";
 import ProductsSkeleton from "./ProductsSkeleton";
+import { AiOutlineSearch } from "react-icons/ai";
 // import ProductItem from "./ProductItem";
 
 function ProductList() {
   const [products, setProducts] = useState([]);
   const [Loading, setLoading] = useState(false);
+  const [searchTerm, setSearchTerm] = useState();
+  const [originalProducts, setOriginalProducts] = useState();
+  const [debouncedSearchTerm, setDebouncedSearchTerm] = useState("");
+
+  const searchRef = useRef(null);
 
   useEffect(() => {
     const fetchProducts = async () => {
@@ -16,21 +22,54 @@ function ProductList() {
           "https://dummyjson.com/products?limit=100",
         );
         setProducts(data.products);
+        setOriginalProducts(data.products);
         setLoading(false);
         // console.log(data);
       } catch (e) {
         console.log(e);
         setLoading(false);
       }
-      const { data } = await axios.get(
-        "https://dummyjson.com/products?limit=100",
-      );
-      setProducts(data.products);
-      setLoading(false);
-      // console.log(data);
     };
     fetchProducts();
   }, []);
+
+  useEffect(() => {
+    const timerId = setTimeout(() => {
+      setDebouncedSearchTerm(searchTerm);
+    }, 300);
+    return () => {
+      clearTimeout(timerId);
+    };
+  }, [searchTerm]);
+
+  useEffect(() => {
+    if (debouncedSearchTerm) {
+      const fetchProducts = async () => {
+        try {
+          setLoading(true);
+          const { data } = await axios.get(
+            `https://dummyjson.com/products/search?q=${searchTerm}`,
+          );
+          setProducts(data.products);
+          setLoading(false);
+          // console.log(data);
+        } catch (e) {
+          console.log(e);
+          setLoading(false);
+        }
+      };
+      fetchProducts();
+    } else {
+      setProducts(originalProducts);
+    }
+  }, [debouncedSearchTerm]);
+
+  useEffect(() => {
+    if (searchRef.current) {
+      searchRef.current.focus();
+    }
+  }, [products]);
+
   if (Loading) return <ProductsSkeleton />;
   return (
     <div className="mt-20 max-w-5xl m-auto">
@@ -131,6 +170,19 @@ function ProductList() {
           </div>
         </div>
         <div className="w-4/5">
+          <div className="relative">
+            <input
+              type="text"
+              placeholder="search your products"
+              ref={searchRef}
+              value={searchTerm}
+              onChange={(e) => setSearchTerm(e.target.value)}
+              className="p-2 pl-10 w-full rounded border shadow focus-outline-none focus:border-primary-accent"
+            />
+            <span className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400 mt-6">
+              <AiOutlineSearch className="w-6 h-6 text-primary-accent" />
+            </span>
+          </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-6 gap-6 ">
             {products.length > 0 &&
               products.map((product) => (
