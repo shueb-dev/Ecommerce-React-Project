@@ -14,7 +14,7 @@ function ProductItem({ product }) {
       />
       <div className="p-4">
         <h3 className="text-primary-text font-bold text-lg font-display">
-          {product.name}
+          {product.title}
         </h3>
         <p className="text-primary-accent font-display text-xl mt-2">
           {product.category}

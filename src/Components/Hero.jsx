@@ -13,10 +13,10 @@ function Hero() {
             of products. From the latest tech gadgets to fashion essentials, we
             have everything you need to elevate your lifestyle.
           </p>
-          <button className="bg-primary-accent rounded-md font-display text-sm font-semibold text-primary-background px-4  py-2 transition-colors hover:text-primary-background hover:border-primary-accent duration-200 ease-in-out cursor-pointer">
+          <button className="bg-primary-accent border border-primary-accent rounded-md font-display text-sm font-semibold text-primary-text px-2  py-3 transition-colors  hover:bg-primary-background duration-200 ease-in-out cursor-pointer">
             Explore Collection
           </button>
-          <button className="border-primary-accent rounded-md font-display text-sm font-semibold text-primary-text shadow-md px-4  py-2 transition-colors hover:bg-primary-accent duration-200 ease-in-out ml-4 cursor-pointer">
+          <button className="border border-primary-accent rounded-md font-display text-sm font-semibold text-primary-text shadow-md px-2  py-3 transition-colors hover:bg-primary-accent duration-200 ease-in-out ml-4 cursor-pointer">
             Discover More
           </button>
         </div>
