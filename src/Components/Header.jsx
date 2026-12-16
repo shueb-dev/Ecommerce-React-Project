@@ -10,7 +10,7 @@ function Header() {
   const { products } = useShop();
   return (
     <div className="fixed top-0 left-0 right-0 bg-primary-background bg-opacity-60 z-10 shadow backdrop-blur-md">
-      <div className="max-w-4xl flex justify-between items-center p-3 m-auto">
+      <div className="max-w-4xl flex  justify-between items-center p-2 md:p-4 m-auto">
         {/* Logo section  */}
         <div className="font-heading text-2xl font-black text-primary-accent cursor-pointer">
           <Link to="/" className="text-primary-text">

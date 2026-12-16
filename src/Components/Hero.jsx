@@ -3,7 +3,7 @@ import React from "react";
 function Hero() {
   return (
     <div className="max-w-5xl m-auto mt-10 ">
-      <div className="flex flex-col-2 justify-between items-center gap-6 pt-6">
+      <div className="flex p-auto flex-col md:flex-col-2 justify-between items-center gap-6 pt-6">
         <div className="w-1/2 space-y-6">
           <h2 className="text-primary-text font-display font-black text-2xl">
             Everything You Love. All in One Place.
@@ -35,7 +35,7 @@ function Hero() {
         <h2 className="text-primary-text font-display font-bold text-2xl">
           Shop By Category
         </h2>
-        <div className="grid grid-cols-3 gap-8 mt-6 ">
+        <div className="grid md:grid-cols-3  gap-8 mt-6 ">
           <div className="relative">
             <img
               src="https://images.pexels.com/photos/31145466/pexels-photo-31145466.jpeg"

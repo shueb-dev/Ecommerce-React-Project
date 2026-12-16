@@ -30,7 +30,7 @@ function FeatureProducts() {
           curated to bring you the best in quality and style.
         </p>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-6 gap-6 ">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-6 gap-4 md:gap-6 ">
           {products.map((product) => (
             <Link
               to={`/product-details/${product.id}`}
