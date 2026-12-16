@@ -4,7 +4,7 @@ function Login() {
   return (
     <div className="max-w-4xl m-auto mt-10 ">
       <div className="flex flex-col items-center justify-between">
-        <h1 className="text-primary-text text-2xl font-bold mb-4 ">
+        <h1 className="text-primary-accent text-2xl font-bold mb-4 ">
           Welcome Back
         </h1>
         <form className="p-6 space-y-4">
