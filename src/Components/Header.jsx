@@ -20,7 +20,7 @@ function Header() {
 
         {/* LINKS SECTION  */}
         <div className="">
-          <ul className="flex  md:gap-4 justify-between items-center">
+          <ul className="flex  gap-4 justify-between items-center">
             <Link
               to="/"
               className="text-primary-text font-display font-medium transition-colors hover:text-primary-accent cursor-pointer"
@@ -51,15 +51,15 @@ function Header() {
         {/* cart login section  */}
         <div className="flex gap-2 md:gap-4 justify-between items-center">
           <Link to="/Login" className="">
-            <FaUserCircle className="text-3xl text-primary-text transition-colors hover:text-primary-accent" />
+            <FaUserCircle className="text-2xl text-primary-text transition-colors hover:text-primary-accent" />
           </Link>
 
           <Link to="/Shop" className="">
-            <FiSearch className="text-3xl text-primary-text transition-colors hover:text-primary-accent" />
+            <FiSearch className="text-2xl text-primary-text transition-colors hover:text-primary-accent" />
           </Link>
 
           <Link to="/Cart" className="relative">
-            <IoCartOutline className="text-3xl text-primary-text transition-colors hover:text-primary-accent" />
+            <IoCartOutline className="text-2xl text-primary-text transition-colors hover:text-primary-accent" />
             <span className="absolute -top-2  -right-2 bg-primary-accent w-5 h-5 rounded-full flex items-center justify-center text-primary-background">
               {products.length}
             </span>
