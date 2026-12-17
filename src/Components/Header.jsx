@@ -20,7 +20,7 @@ function Header() {
 
         {/* LINKS SECTION  */}
         <div className="">
-          <ul className="flex gap-4 justify-between items-center">
+          <ul className="flex  md:gap-4 justify-between items-center">
             <Link
               to="/"
               className="text-primary-text font-display font-medium transition-colors hover:text-primary-accent cursor-pointer"
@@ -49,7 +49,7 @@ function Header() {
         </div>
 
         {/* cart login section  */}
-        <div className="flex gap-4 justify-between items-center">
+        <div className="flex gap-2 md:gap-4 justify-between items-center">
           <Link to="/Login" className="">
             <FaUserCircle className="text-3xl text-primary-text transition-colors hover:text-primary-accent" />
           </Link>
