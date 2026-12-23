@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 function About() {
   return (
@@ -37,10 +38,10 @@ function About() {
           <div className="bg-secondary-background p-6 rounded-lg shadow-sm space-y-2">
             <h3 className="text-primary-text font-bold font-display">Vision</h3>
             <p className="text-secondary-text text-sm/relaxed text-md">
-              Our mission is to provide our customers with a seamless shopping
-              experience that saves them time and money. We strive to offer a
-              wide selection of high-quality products at competitive prices,
-              while also providing exceptional customer service.
+              Our Vision is to be the go-to destination for online shopping,
+              where customers can find everything they need in one convenient
+              place. We aim to create a community of satisfied customers who
+              trust us to deliver quality products and exceptional service.
             </p>
           </div>
         </div>
@@ -89,9 +90,12 @@ function About() {
           <h2 className="text-primary-text font-display text-2xl mb-4 font-bold">
             Explore What We Offer
           </h2>
-          <button className="bg-primary-accent border border-primary-accent rounded-md font-display text-lg font-semibold text-primary-text px-6   py-3 transition-colors  hover:bg-primary-background duration-200 ease-in-out cursor-pointer">
+          <Link
+            to="/Shop"
+            className="bg-primary-accent border border-primary-accent rounded-md font-display text-lg font-semibold text-primary-text px-6   py-3 transition-colors  hover:bg-primary-background duration-200 ease-in-out cursor-pointer"
+          >
             Shop Now
-          </button>
+          </Link>
         </div>
       </div>
     </div>
