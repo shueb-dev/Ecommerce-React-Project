@@ -8,7 +8,7 @@ function About() {
         Shopping Made Simple. Living Made Better.
       </h1>
       <img
-        src="../../public/about.jpg"
+        src="https://images.pexels.com/photos/6170185/pexels-photo-6170185.jpeg"
         className=" object-cover max-w-full w-full h-110 rounded-lg shadow-2xl"
         alt="about image"
       />
